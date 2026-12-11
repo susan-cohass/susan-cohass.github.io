@@ -1,0 +1,32 @@
+name: susan-cohass-platform
+kind: website
+course: "Social Understanding & Solutions through AI-Agent Networks"
+audience: students who participated in the course
+hosting: github-pages
+repo: susan-cohass/susan-cohass.github.io
+url: https://susan-cohass.github.io
+publish_source: /docs            # Pages serves only docs/; governance files stay unpublished as pages
+repo_visibility: public          # everything committed is world-readable
+stack: jekyll                    # approved by user 2026-12-11; source in docs/
+build: github-actions            # proposed: pinned Ruby/Jekyll via Actions (needs approval); fallback: classic Pages build
+sections: [home, teaching, materials, grant-publication, community, about]
+language: en
+design_reference: https://ai.lingnan.top/
+assistant:
+  name: Susanna
+  placement: [home floating icon -> chat panel, community Q&A]
+  backend: TBD                   # API key must live in a server-side proxy, never in the repo or browser
+  status: on-hold (logo placeholder "coming soon"; no chat UI or API until server migration)
+showcase:
+  location: community
+  consent: per-project consent statement shown at bottom of each project page; signed consent records kept OFF-repo
+local_preview: "bundle exec jekyll serve --source docs"   # requires Ruby gems (install needs approval)
+assets:
+  logos: susanna/
+data_policy:
+  forbid_in_repo:
+    - student names linked to grades, IDs, emails, or assessments
+    - unpublished student work without written consent
+    - credentials, tokens, analytics keys
+  student_content_requires: explicit consent recorded in the task brief
+latest_task: TASK-v1.md

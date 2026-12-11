@@ -1,0 +1,14 @@
+- sample: true
+  name: "Sample Civic Data Collective"
+  type: "Non-profit research group"
+  role: "Co-designs community problem briefs and reviews student prototypes for public-interest impact."
+
+- sample: true
+  name: "Sample Neighbourhood Care Network"
+  type: "Community service organisation"
+  role: "Provides real-world service-navigation scenarios and feedback on plain-language accessibility."
+
+- sample: true
+  name: "Sample Open Verification Lab"
+  type: "Independent testing initiative"
+  role: "Contributes open evaluation checklists and guest workshops on auditing AI-agent outputs."

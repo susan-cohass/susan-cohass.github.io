@@ -1,0 +1,39 @@
+- sample: true
+  cohort: "Sample cohort A"
+  items:
+    - sample: true
+      title: "Week 1 Slides: Introduction to Agentic Workflows"
+      type: "slides"
+      url: "#"
+    - sample: true
+      title: "Lab Guide 1: Setting Up a Verifiable Agent Workbench"
+      type: "lab guide"
+      url: "#"
+    - sample: true
+      title: "Worked Case: Community Event Triage Assistant"
+      type: "case"
+      url: "#"
+    - sample: true
+      title: "Lab Guide 2: Four-Case Testing and Audit Logs"
+      type: "lab guide"
+      url: "#"
+
+- sample: true
+  cohort: "Sample cohort B"
+  items:
+    - sample: true
+      title: "Week 1 Slides: Bottom-Up Social Problem Framing"
+      type: "slides"
+      url: "#"
+    - sample: true
+      title: "Lab Guide 1: From Vague Idea to Executable Specification"
+      type: "lab guide"
+      url: "#"
+    - sample: true
+      title: "Worked Case: Plain-Language Policy Summariser"
+      type: "case"
+      url: "#"
+    - sample: true
+      title: "Week 10 Slides: Multi-Agent Coordination and Escalation"
+      type: "slides"
+      url: "#"

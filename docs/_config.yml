@@ -1,0 +1,20 @@
+title: SUSAN · Social Understanding & Solutions
+url: https://susan-cohass.github.io
+baseurl: ""
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+collections:
+  projects:
+    output: true
+    permalink: /community/projects/:name/
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+exclude:
+  - vendor
+  - Gemfile
+  - Gemfile.lock

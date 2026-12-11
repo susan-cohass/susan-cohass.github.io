@@ -1,0 +1,44 @@
+- sample: true
+  authors: "Mei Lin Tan, Arjun Nair, and Hannah Lim"
+  year: 2026
+  title: "From Vague Social Problems to Verifiable Agent Specifications"
+  venue: "Sample Journal of Agentic Social Science"
+  type: "journal"
+  summary: "Proposes a structured specification method that helps interdisciplinary teams turn community needs into testable AI-agent workflows."
+  url: "#"
+
+- sample: true
+  authors: "Daniel Koh and Mei Lin Tan"
+  year: 2026
+  title: "When Not to Deploy an Agent: A Decision Rubric for Civic Organisations"
+  venue: "Sample Working Papers in Digital Governance"
+  type: "working paper"
+  summary: "Outlines five practical criteria for deciding when deterministic tools or human processes outperform autonomous AI agents."
+  url: "#"
+
+- sample: true
+  authors: "Siti Rahmah, Kevin Yeo, and Mei Lin Tan"
+  year: 2025
+  title: "Four-Case Testing for Student-Built Multi-Agent Projects"
+  venue: "Sample Review of Computing Education"
+  type: "journal"
+  summary: "Evaluates a lightweight testing framework covering normal, known-error, rephrased, and out-of-scope inputs in classroom projects."
+  url: "#"
+
+- sample: true
+  authors: "Mei Lin Tan and Priya Subramaniam"
+  year: 2025
+  title: "Small Teams, Real Services: Field Notes from AI-Native Micro-Organisations"
+  venue: "Sample Institute for Future Work Reports"
+  type: "report"
+  summary: "Documents how three small community groups use modular agent workflows while keeping human accountability intact."
+  url: "#"
+
+- sample: true
+  authors: "Lucas Chong, Nadia Osman, and Mei Lin Tan"
+  year: 2026
+  title: "Transparent Logging Patterns for Human-in-the-Loop Policy Assistants"
+  venue: "Sample Symposium on Public-Interest AI"
+  type: "working paper"
+  summary: "Introduces readable audit trails that let non-technical reviewers trace sources, tool calls, and escalation points."
+  url: "#"

@@ -1,0 +1,10 @@
+.DS_Store
+.env
+*.local.*
+node_modules/
+_site/
+.cache/
+private/
+
+# Confidential inputs: never commit
+content/

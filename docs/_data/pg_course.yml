@@ -1,0 +1,58 @@
+sample: true
+title: "Agentic Systems for Public Policy"
+level: "Postgraduate"
+facts:
+  weeks: 13
+  session_length: "3 hours (evening seminar)"
+  format: "Blended seminar, policy studio, and applied capstone"
+overview: >
+  This postgraduate seminar examines how multi-agent AI systems can support
+  policy analysis, public-service delivery, and civic oversight. Students move
+  from institutional problem framing to building audited, human-in-the-loop
+  agent workflows tailored to public-sector constraints. Throughout the term,
+  participants test real-world trade-offs in reliability, governance, and
+  accountability.
+aims:
+  - "Analyse where agentic AI workflows can improve public-sector research, coordination, and service delivery—and where they introduce unacceptable risk."
+  - "Design auditable multi-agent architectures that respect legal, ethical, and institutional boundaries."
+  - "Evaluate agent outputs using structured evidence standards, red-teaming, and human oversight protocols."
+  - "Communicate technical trade-offs and governance recommendations clearly to senior policy stakeholders."
+learning_outcomes:
+  - "Formulate a policy or public-administration problem as a bounded, verifiable agentic workflow."
+  - "Compare single-agent and multi-agent architectures for document synthesis, triage, and scenario analysis."
+  - "Implement reproducible evaluation suites that test accuracy, robustness, and policy compliance."
+  - "Assess privacy, fairness, and accountability risks in public-facing AI deployments."
+  - "Design human-in-the-loop review and escalation procedures for high-stakes decisions."
+  - "Present an audited prototype and governance brief to non-technical decision-makers."
+schedule:
+  - week: 1
+    theme: "Policy work in the era of agentic AI"
+  - week: 2
+    theme: "Institutional problem framing and scope boundaries"
+  - week: 3
+    theme: "Evidence pipelines: retrieval, citation, and provenance"
+  - week: 4
+    theme: "Workflow decomposition and tool interfaces"
+  - week: 5
+    theme: "Evaluation design: rubrics, benchmarks, and failure modes"
+  - week: 6
+    theme: "Human-in-the-loop oversight and escalation design"
+  - week: 7
+    theme: "Mid-term architecture and risk review"
+  - week: 8
+    theme: "Multi-agent coordination for policy synthesis"
+  - week: 9
+    theme: "Privacy, data governance, and public-sector constraints"
+  - week: 10
+    theme: "Red-teaming, bias auditing, and stress testing"
+  - week: 11
+    theme: "Procurement, maintenance, and organisational adoption"
+  - week: 12
+    theme: "Capstone studio and stakeholder rehearsal"
+  - week: 13
+    theme: "Public policy showcase and governance briefing"
+assessment_kinds:
+  - "Seminar discussion and weekly policy memos"
+  - "Individual workflow audit and evaluation report"
+  - "Mid-term architecture and risk brief"
+  - "Applied team capstone prototype and governance briefing"

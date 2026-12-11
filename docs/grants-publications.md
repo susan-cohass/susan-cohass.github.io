@@ -1,0 +1,7 @@
+---
+layout: page
+title: Grant & Publication
+lead: Research grants, papers and public outputs connected to SUSAN.
+permalink: /grants-publications/
+---
+<div data-tabs><div class="tabs" role="tablist" aria-label="Research outputs"><a role="tab" id="tab-grants" aria-controls="grants" href="#grants">Grants</a><a role="tab" id="tab-publications" aria-controls="publications" href="#publications">Publications</a></div><section role="tabpanel" id="grants" aria-labelledby="tab-grants"><h2>Grants</h2>{% for item in site.data.grants %}<article class="entry">{% if item.sample %}<span class="sample">Sample content</span>{% endif %}<h3>{{ item.title | escape }}</h3><p class="entry-meta">{{ item.funder | escape }} · {{ item.period | escape }} · {{ item.role | escape }}</p><p>{{ item.summary | escape }}</p></article>{% else %}<p>Coming soon.</p>{% endfor %}</section><section role="tabpanel" id="publications" aria-labelledby="tab-publications"><h2>Publications</h2>{% for item in site.data.publications %}<article class="entry">{% if item.sample %}<span class="sample">Sample content</span>{% endif %}<h3>{{ item.title | escape }}</h3><p class="entry-meta">{{ item.authors | escape }} · {{ item.year }} · {{ item.venue | escape }} · {{ item.type | escape }}</p><p>{{ item.summary | escape }}</p></article>{% else %}<p>Coming soon.</p>{% endfor %}</section></div>

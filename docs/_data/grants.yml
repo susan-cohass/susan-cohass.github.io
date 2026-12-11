@@ -1,0 +1,23 @@
+- sample: true
+  title: "Auditable AI Agents for Municipal Service Triage"
+  funder: "Sample Foundation for Civic AI"
+  period: "2026–2028"
+  role: "Principal Investigator"
+  summary: "Develops open evaluation protocols and human-in-the-loop triage workflows so local public agencies can test AI agents for reliability and fairness before deployment."
+  url: "#"
+
+- sample: true
+  title: "Community-Led Agentic Tools for Small Social Enterprises"
+  funder: "Sample Regional Social Innovation Fund"
+  period: "2025–2027"
+  role: "Co-Investigator"
+  summary: "Studies how small non-profits and one-person social enterprises adopt lightweight AI-agent workflows for outreach, reporting, and knowledge management."
+  url: "#"
+
+- sample: true
+  title: "Curriculum Frameworks for Responsible Agentic Literacy"
+  funder: "Sample Council for Higher Education Innovation"
+  period: "2026–2027"
+  role: "Lead Educator"
+  summary: "Creates reusable lab guides, verification rubrics, and open case studies for teaching interdisciplinary students to build and audit AI-agent systems."
+  url: "#"

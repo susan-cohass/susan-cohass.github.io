@@ -1,0 +1,4 @@
+---
+layout: default
+---
+{% if page.consent.statement and page.consent.date %}<section class="page-hero"><div class="container"><h1>{{ page.title | escape }}</h1><p>{{ page.summary | escape }}</p></div></section><article class="container page project-body">{% if page.sample %}<span class="sample">Sample content</span>{% endif %}<p><strong>{{ page.authors | join: ', ' | escape }}</strong><br>{{ page.cohort | escape }}</p>{% if page.image and page.image.alt %}<img src="{{ page.image.src | relative_url }}" alt="{{ page.image.alt | escape }}">{% endif %}{{ content }}{% include consent.html %}</article>{% endif %}

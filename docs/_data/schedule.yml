@@ -1,0 +1,26 @@
+- week: 1
+  theme: "Intro: AI agents, bottom-up problem-solving"
+- week: 2
+  theme: "Agentic workbench"
+- week: 3
+  theme: "Ideas to executable tasks"
+- week: 4
+  theme: "Skills and reusable tools (guest talk TBC)"
+- week: 5
+  theme: "Data–analysis–report workflow"
+- week: 6
+  theme: "Knowledge bases, tool calling, automation"
+- week: 7
+  theme: "Technical review: problem to agent design"
+- week: 8
+  theme: "Practical check and critical review: when is an agent warranted?"
+- week: 9
+  theme: "One-person companies and AI-native organisations (field visit TBC)"
+- week: 10
+  theme: "Multi-agent coordination"
+- week: 11
+  theme: "Team integration studio"
+- week: 12
+  theme: "Responsible and accountable AI"
+- week: 13
+  theme: "Final project Roadshow (live demos)"

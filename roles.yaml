@@ -1,0 +1,81 @@
+version: "2026-12-11"
+updated_by: user
+workflow: claude-codex-antigravity
+project_type: website
+
+agents:
+  claude_code:
+    command: claude
+    role: designer_architect_maintainer
+    responsibilities:
+      - clarify_requirements_with_user
+      - information_architecture_and_visual_design
+      - design_system_decisions
+      - decompose_and_assign_tasks
+      - review_and_accept_deliverables
+      - accessibility_privacy_security_review
+      - release_management_git_and_deploy
+      - maintain_governance_files
+    priority: 1
+    file_suffix: cc
+
+  codex:
+    command: codex
+    role: site_implementation_agent
+    default_model: "Terra-6.1 Low-effort"
+    responsibilities:
+      - html_css_js_implementation
+      - components_and_layout
+      - responsive_and_accessible_markup
+      - build_and_validation_scripts
+      - link_html_accessibility_checks
+      - bug_fixing_and_refactoring
+    priority: 2
+    file_suffix: codex
+
+  antigravity:
+    command: agy
+    role: content_and_documentation_agent
+    responsibilities:
+      - course_page_copy
+      - student_facing_guides_and_faq
+      - summarizing_course_materials
+      - proofreading_and_multilingual_review
+      - consistency_and_tone_review
+      - readme_and_contributor_docs
+    priority: 3
+    file_suffix: agy
+
+conflict_policy:
+  order: [claude_code, codex, antigravity]
+  concurrent_editing: forbidden
+
+communication:
+  primary_format: markdown
+  handoff_directory: tasks
+  require_artifacts_on_disk: true
+
+file_naming:
+  date_format: YYMMDD
+  examples: [ia-261211-cc.md, copy-261211-agy.md, impl-261211-codex.md]
+
+validation:
+  required_before_acceptance:
+    - local_preview_renders
+    - html_validation_if_configured
+    - internal_link_check
+    - accessibility_check
+    - mobile_viewport_check
+    - review_git_diff
+    - no_student_private_data_or_secrets
+
+safety:
+  require_user_approval_for:
+    - git_commit
+    - git_push            # push to main == public deploy
+    - github_pages_or_actions_settings
+    - dependency_installation
+    - third_party_scripts_analytics_or_embeds
+    - publishing_student_content
+    - file_deletion
+    - external_network_access
