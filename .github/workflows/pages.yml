@@ -14,7 +14,13 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # Repo uses SHA-256 object format; actions/checkout cannot fetch it,
+      # so clone with plain git (supports sha256 natively).
+      - name: Checkout (sha256-compatible)
+        run: |
+          git clone --depth 1 --branch "${GITHUB_REF_NAME}" "https://github.com/${GITHUB_REPOSITORY}.git" src
+          shopt -s dotglob && mv src/* . && rmdir src
+          git rev-parse --show-object-format HEAD
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '4.0'
